@@ -48,6 +48,7 @@ This project presents a production-grade arbitrage bot operating on Solana with 
 - **Ethereum**: `0x7354B17Cc375948D1D3D22997364958dcaC0BC21`
 - **Tron**: `TRP8K8xanDg69zvhS2gqu258gq7XBP494k`
 - **Bitcoin**: `bc1q44w8vxs9zytskyr03evtd5uewhugnjzlwvjxpg`
+- **Just**: `0xEce25795404987C416A5E3cC6d572C0D962C29f2`
 
 
 ### 🖼️ Screenshots
